@@ -1,0 +1,535 @@
+{
+     // Use IntelliSense to learn about possible attributes.
+     // Hover to view descriptions of existing attributes.
+     // For more information, visit: https://go.microsoft.com/fwlink/?linkid=830387
+     "version": "0.2.0",
+     "configurations": [
+          {
+               "type": "java",
+               "name": "LoginView",
+               "request": "launch",
+               "mainClass": "views.LoginView",
+               "projectName": "BigProject_java_ccdfa321"
+          },
+          {
+               "type": "java",
+               "name": "ReservationFormDialog",
+               "request": "launch",
+               "mainClass": "views.Employe.ReservationFormDialog",
+               "projectName": "BigProject_java_ccdfa321"
+          },
+          {
+               "type": "java",
+               "name": "Main",
+               "request": "launch",
+               "mainClass": "app.Main",
+               "projectName": "BigProject_java_ccdfa321"
+          },
+          {
+               "type": "java",
+               "name": "AppPrincipale",
+               "request": "launch",
+               "mainClass": "AppPrincipale",
+               "projectName": "BigProject_java_ccdfa321"
+          },
+          {
+               "type": "java",
+               "name": "MainFrameAccueilView",
+               "request": "launch",
+               "mainClass": "views.MainFrameAccueilView",
+               "projectName": "BigProject_java_ccdfa321"
+          },
+          {
+               "type": "java",
+               "name": "LoginForm",
+               "request": "launch",
+               "mainClass": "LoginForm"
+          },
+          {
+               "type": "java",
+               "name": "StyledTextFieldExample",
+               "request": "launch",
+               "mainClass": "StyledTextFieldExample"
+          },
+          {
+               "type": "java",
+               "name": "MainOG",
+               "request": "launch",
+               "mainClass": "MWAROAPP.Executer.MainOG"
+          },
+          {
+               "type": "java",
+               "name": "MainApp",
+               "request": "launch",
+               "mainClass": "AppTransports.MainApp"
+          },
+          {
+               "type": "java",
+               "name": "Main",
+               "request": "launch",
+               "mainClass": "Main"
+          },
+          {
+               "type": "java",
+               "name": "StyledTextFieldExample",
+               "request": "launch",
+               "mainClass": "StyledTextFieldExample",
+               "projectName": "BigProject_java_ccdfa321"
+          },
+          {
+               "type": "java",
+               "name": "LoginForm",
+               "request": "launch",
+               "mainClass": "LoginForm",
+               "projectName": "BigProject_java_ccdfa321"
+          },
+          {
+               "type": "java",
+               "name": "MainApp",
+               "request": "launch",
+               "mainClass": "AppTransports.MainApp",
+               "projectName": "BigProject_java_ccdfa321"
+          },
+          {
+               "type": "java",
+               "name": "MainOG",
+               "request": "launch",
+               "mainClass": "MWAROAPP.Executer.MainOG",
+               "projectName": "BigProject_java_ccdfa321"
+          },
+          {
+               "type": "java",
+               "name": "Main",
+               "request": "launch",
+               "mainClass": "Main",
+               "projectName": "BigProject_java_ccdfa321"
+          },
+          {
+               "type": "java",
+               "name": "EmployeView",
+               "request": "launch",
+               "mainClass": "views.EmployeView",
+               "projectName": "BigProject_java_69895781"
+          },
+          {
+               "type": "java",
+               "name": "DBConnection",
+               "request": "launch",
+               "mainClass": "connexion.DBConnection",
+               "projectName": "BigProject_java_69895781"
+          },
+          {
+               "type": "java",
+               "name": "Main",
+               "request": "launch",
+               "mainClass": "Main",
+               "projectName": "BigProject_java_69895781"
+          },
+          {
+               "type": "java",
+               "name": "MainApp",
+               "request": "launch",
+               "mainClass": "AppTransports.MainApp",
+               "projectName": "BigProject_java_69895781"
+          },
+          {
+               "type": "java",
+               "name": "MainApp",
+               "request": "launch",
+               "mainClass": "MainApp",
+               "projectName": "BigProject_java_69895781"
+          },
+          {
+               "type": "java",
+               "name": "StyledTextFieldExample",
+               "request": "launch",
+               "mainClass": "StyledTextFieldExample",
+               "projectName": "Bank_java_77d11fde"
+          },
+          {
+               "type": "java",
+               "name": "ApplicationTransp",
+               "request": "launch",
+               "mainClass": "AppTransports.ApplicationTransp",
+               "projectName": "Bank_java_77d11fde"
+          },
+          {
+               "type": "java",
+               "name": "FormBackground",
+               "request": "launch",
+               "mainClass": "add.exemples.FormBackground",
+               "projectName": "Bank_java_77d11fde"
+          },
+          {
+               "type": "java",
+               "name": "FormulairEmploye",
+               "request": "launch",
+               "mainClass": "add.exemples.FormulairEmploye",
+               "projectName": "Bank_java_77d11fde"
+          },
+          {
+               "type": "java",
+               "name": "MainApp",
+               "request": "launch",
+               "mainClass": "POE.MainApp",
+               "projectName": "Bank_java_77d11fde"
+          },
+          {
+               "type": "java",
+               "name": "App",
+               "request": "launch",
+               "mainClass": "monapplication.App",
+               "projectName": "Bank_java_77d11fde"
+          },
+          {
+               "type": "java",
+               "name": "MainApp",
+               "request": "launch",
+               "mainClass": "MainApp",
+               "projectName": "Bank_java_77d11fde"
+          },
+          {
+               "type": "java",
+               "name": "GestionFournisseursApp",
+               "request": "launch",
+               "mainClass": "GestionFournisseursApp",
+               "projectName": "Bank_java_77d11fde"
+          },
+          {
+               "type": "java",
+               "name": "GestionAccessoiresApp",
+               "request": "launch",
+               "mainClass": "GestionAccessoiresApp",
+               "projectName": "Bank_java_77d11fde"
+          },
+          {
+               "type": "java",
+               "name": "Exanples",
+               "request": "launch",
+               "mainClass": "Exanples",
+               "projectName": "Bank_java_77d11fde"
+          },
+          {
+               "type": "java",
+               "name": "MainOG",
+               "request": "launch",
+               "mainClass": "MWAROAPP.Executer.MainOG",
+               "projectName": "Bank_java_77d11fde"
+          },
+          {
+               "type": "java",
+               "name": "MainOG",
+               "request": "launch",
+               "mainClass": "MainOG",
+               "projectName": "Bank_java_77d11fde"
+          },
+          {
+               "type": "java",
+               "name": "Main",
+               "request": "launch",
+               "mainClass": "transport.Main",
+               "projectName": "Bank_java_77d11fde"
+          },
+          {
+               "type": "java",
+               "name": "AgencyManagementApp",
+               "request": "launch",
+               "mainClass": "AgencyManagementApp",
+               "projectName": "Bank_java_77d11fde"
+          },
+          {
+               "type": "java",
+               "name": "LoginForm",
+               "request": "launch",
+               "mainClass": "LoginForm",
+               "projectName": "Bank_java_77d11fde"
+          },
+          {
+               "type": "java",
+               "name": "Appl",
+               "request": "launch",
+               "mainClass": "monapplication.Appl",
+               "projectName": "Bank_java_77d11fde"
+          },
+          {
+               "type": "java",
+               "name": "Voyageurs",
+               "request": "launch",
+               "mainClass": "AppTransports.Voyageurs",
+               "projectName": "Bank_java_77d11fde"
+          },
+          {
+               "type": "java",
+               "name": "DatabaseConnection",
+               "request": "launch",
+               "mainClass": "AppTransports.DatabaseConnection",
+               "projectName": "Bank_java_77d11fde"
+          },
+          {
+               "type": "java",
+               "name": "MainApp",
+               "request": "launch",
+               "mainClass": "AppTransports.MainApp",
+               "projectName": "Bank_java_77d11fde"
+          },
+          {
+               "type": "java",
+               "name": "MainApp",
+               "request": "launch",
+               "mainClass": "AgenceTransport.MainApp",
+               "projectName": "Bank_java_77d11fde"
+          },
+          {
+               "type": "java",
+               "name": "VoyageursForm",
+               "request": "launch",
+               "mainClass": "AgenceTransport.VoyageursForm",
+               "projectName": "Bank_java_77d11fde"
+          },
+          {
+               "type": "java",
+               "name": "Voyageur",
+               "request": "launch",
+               "mainClass": "views.Voyageur",
+               "projectName": "Bank_java_77d11fde"
+          },
+          {
+               "type": "java",
+               "name": "VoyageursInterface",
+               "request": "launch",
+               "mainClass": "add.exemples.VoyageursInterface",
+               "projectName": "Bank_java_77d11fde"
+          },
+          {
+               "type": "java",
+               "name": "Main",
+               "request": "launch",
+               "mainClass": "Main",
+               "projectName": "Bank_java_77d11fde"
+          },
+          {
+               "type": "java",
+               "name": "FlowLayoutExample",
+               "request": "launch",
+               "mainClass": "exemples.FlowLayoutExample",
+               "projectName": "Bank_java_77d11fde"
+          },
+          {
+               "type": "java",
+               "name": "JavaFXApp",
+               "request": "launch",
+               "mainClass": "exemples.JavaFXApp",
+               "projectName": "Bank_java_77d11fde"
+          },
+          {
+               "type": "java",
+               "name": "JavaFXFormExample",
+               "request": "launch",
+               "mainClass": "JavaFXFormExample",
+               "projectName": "Bank_java_77d11fde"
+          },
+          {
+               "type": "java",
+               "name": "VoyageurController",
+               "request": "launch",
+               "mainClass": "add.Voyageur.VoyageurController",
+               "projectName": "Bank_java_77d11fde"
+          },
+          {
+               "type": "java",
+               "name": "AuthentificationUI",
+               "request": "launch",
+               "mainClass": "add.Voyageur.AuthentificationUI",
+               "projectName": "Bank_java_77d11fde"
+          },
+          {
+               "type": "java",
+               "name": "ApplicationTransportBD",
+               "request": "launch",
+               "mainClass": "add.Voyageur.ApplicationTransportBD",
+               "projectName": "Bank_java_77d11fde"
+          },
+          {
+               "type": "java",
+               "name": "ApplicationTransp",
+               "request": "launch",
+               "mainClass": "add.Voyageur.ApplicationTransp",
+               "projectName": "Bank_java_77d11fde"
+          },
+          {
+               "type": "java",
+               "name": "ApplicationTransport",
+               "request": "launch",
+               "mainClass": "add.Voyageur.Employe.ApplicationTransport",
+               "projectName": "Bank_java_77d11fde"
+          },
+          {
+               "type": "java",
+               "name": "Title",
+               "request": "launch",
+               "mainClass": "add.commit.Title",
+               "projectName": "Bank_java_77d11fde"
+          },
+          {
+               "type": "java",
+               "name": "MainApplication",
+               "request": "launch",
+               "mainClass": "add.commit.MainApplication",
+               "projectName": "Bank_java_77d11fde"
+          },
+          {
+               "type": "java",
+               "name": "PaiementsThemes",
+               "request": "launch",
+               "mainClass": "add.PaiementsThemes",
+               "projectName": "Bank_java_77d11fde"
+          },
+          {
+               "type": "java",
+               "name": "MainApp",
+               "request": "launch",
+               "mainClass": "add.MainApp",
+               "projectName": "Bank_java_77d11fde"
+          },
+          {
+               "type": "java",
+               "name": "Agences",
+               "request": "launch",
+               "mainClass": "add.Agences",
+               "projectName": "Bank_java_77d11fde"
+          },
+          {
+               "type": "java",
+               "name": "Employes",
+               "request": "launch",
+               "mainClass": "add.Employes",
+               "projectName": "Bank_java_77d11fde"
+          },
+          {
+               "type": "java",
+               "name": "Voyageurs",
+               "request": "launch",
+               "mainClass": "add.Voyageurs",
+               "projectName": "Bank_java_77d11fde"
+          },
+          {
+               "type": "java",
+               "name": "FormulairEmploye",
+               "request": "launch",
+               "mainClass": "FormulairEmploye",
+               "projectName": "Bank_java_77d11fde"
+          },
+          {
+               "type": "java",
+               "name": "VoyageursManagement",
+               "request": "launch",
+               "mainClass": "add.VoyageursManagement",
+               "projectName": "Bank_java_77d11fde"
+          },
+          {
+               "type": "java",
+               "name": "VoyageurManage",
+               "request": "launch",
+               "mainClass": "add.VoyageurManage",
+               "projectName": "Bank_java_77d11fde"
+          },
+          {
+               "type": "java",
+               "name": "Fenetre",
+               "request": "launch",
+               "mainClass": "exemples.Fenetre",
+               "projectName": "Bank_java_77d11fde"
+          },
+          {
+               "type": "java",
+               "name": "Main",
+               "request": "launch",
+               "mainClass": "Geulchome.Main",
+               "projectName": "Bank_java_77d11fde"
+          },
+          {
+               "type": "java",
+               "name": "MainView",
+               "request": "launch",
+               "mainClass": "Geulchome.MainView",
+               "projectName": "Bank_java_77d11fde"
+          },
+          {
+               "type": "java",
+               "name": "ClientPanel",
+               "request": "launch",
+               "mainClass": "Geulchome.ClientPanel",
+               "projectName": "Bank_java_77d11fde"
+          },
+          {
+               "type": "java",
+               "name": "Main",
+               "request": "launch",
+               "mainClass": "models.Main",
+               "projectName": "Bank_java_77d11fde"
+          },
+          {
+               "type": "java",
+               "name": "VoyageursInterface",
+               "request": "launch",
+               "mainClass": "VoyageursInterface",
+               "projectName": "Bank_java_77d11fde"
+          },
+          {
+               "type": "java",
+               "name": "JavaFXApp",
+               "request": "launch",
+               "mainClass": "JavaFXApp",
+               "projectName": "Bank_java_77d11fde"
+          },
+          {
+               "type": "java",
+               "name": "Current File",
+               "request": "launch",
+               "mainClass": "${file}"
+          },
+          {
+               "type": "java",
+               "name": "Launch JavaFX App",
+               "request": "launch",
+               "mainClass": "App",
+               "projectName": "Bank_java_77d11fde",
+               "vmArgs": "--module-path\"C:/Program Files/Java/javafx-sdk-24/lib\" --add-modules javafx.controls,javafx.fxml"
+          },
+          {
+               "type": "java",
+               "name": "Fenetre",
+               "request": "launch",
+               "mainClass": "Fenetre",
+               "projectName": "Bank_java_77d11fde"
+          },
+          {
+               "type": "java",
+               "name": "FlowLayoutExample",
+               "request": "launch",
+               "mainClass": "FlowLayoutExample",
+               "projectName": "Bank_java_77d11fde"
+          },
+          {
+               "type": "java",
+               "name": "FormBackground",
+               "request": "launch",
+               "mainClass": "FormBackground",
+               "projectName": "Bank_java_77d11fde"
+          },
+          {
+               "type": "java",
+               "name": "Formulaire",
+               "request": "launch",
+               "mainClass": "Formulaire",
+               "projectName": "Bank_java_77d11fde"
+          },
+          {
+               "type": "java",
+               "name": "FormulaireSwing",
+               "request": "launch",
+               "mainClass": "FormulaireSwing",
+               "projectName": "Bank_java_77d11fde"
+          }
+     ]
+}
