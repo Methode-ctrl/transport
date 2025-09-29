@@ -14,11 +14,8 @@ public class Agence {
     }
 
     public Agence() {
-        this.nom = nom;
-        this.adresse = adresse;
-        this.telephone = telephone;
+        // Constructeur par défaut
     }
-
     public int getId() {
         return id;
     }

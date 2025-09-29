@@ -11,7 +11,7 @@ public class Ticket {
 
     public Ticket() {}
 
-    public Ticket(int id, String numero, double prix, Date date_emission, int id_reservation) {
+    public Ticket(int id_ticket, String numero, double prix, Date date_emission, int id_reservation) {
         this.id_ticket = id_ticket;
         this.numero = numero;
         this.prix = prix;

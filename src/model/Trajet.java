@@ -12,13 +12,13 @@ public class Trajet {
     private LocalTime heureDepart;
     private long id_agence;
 
-    public Trajet(String villeDepart, String villeArrivee, LocalDate dateDepart, LocalTime heureDepart, int id_agence) {
+    public Trajet(int idTrajet,String villeDepart, String villeArrivee, LocalDate dateDepart, LocalTime heureDepart, int id_agence) {
         this.idTrajet = idTrajet;
         this.villeDepart = villeDepart;
         this.villeArrivee = villeArrivee;
         this.dateDepart = dateDepart;
         this.heureDepart = heureDepart;
-        this.id_agence = id_agence;
+        this.id_agence = 0;
     }
 
 

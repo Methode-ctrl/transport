@@ -13,13 +13,24 @@ public class PaiementEmployeView extends JPanel {
     private DefaultTableModel model;
     private JButton btnAdd, btnEdit, btnDelete;
     private PaiementEmployeController controller;
+    private JTextField searchField; // Champ de recherche
+    private JButton searchButton;   // Bouton de recherche
 
     public PaiementEmployeView() {
         setLayout(new BorderLayout());
         setBackground(new Color(245, 250, 255));
 
+        // Panneau de recherche
+        JPanel searchPanel = new JPanel(new FlowLayout());
+        searchField = new JTextField(15);
+        searchButton = new JButton("🔍 Rechercher Client");
+        searchPanel.add(new JLabel("Rechercher par Nom/ID :"));
+        searchPanel.add(searchField);
+        searchPanel.add(searchButton);
+        add(searchPanel, BorderLayout.NORTH);
+
         // Table avec colonnes
-        model = new DefaultTableModel(new String[]{"ID", "Montant", "Date de Reservation", "ID Réservation"}, 0);
+        model = new DefaultTableModel(new String[]{"ID", "Montant", "Date de Paiement", "ID Réservation"}, 0);
         table = new JTable(model);
         table.setRowHeight(25);
         add(new JScrollPane(table), BorderLayout.CENTER);
@@ -39,6 +50,9 @@ public class PaiementEmployeView extends JPanel {
 
         // Contrôleur
         controller = new PaiementEmployeController(this);
+
+        // Ajouter les écouteurs
+        searchButton.addActionListener(e -> controller.rechercherClient());
     }
 
     // Mettre à jour le tableau
@@ -74,15 +88,12 @@ public class PaiementEmployeView extends JPanel {
     }
 
     // Accesseurs pour les boutons
-    public JButton getBtnAjouter() {
-        return btnAdd;
-    }
+    public JButton getBtnAjouter() { return btnAdd; }
+    public JButton getBtnModifier() { return btnEdit; }
+    public JButton getBtnSupprimer() { return btnDelete; }
 
-    public JButton getBtnModifier() {
-        return btnEdit;
-    }
-
-    public JButton getBtnSupprimer() {
-        return btnDelete;
+    // Getter pour le champ de recherche
+    public String getSearchText() {
+        return searchField.getText().trim();
     }
 }

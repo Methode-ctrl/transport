@@ -6,6 +6,13 @@
      "configurations": [
           {
                "type": "java",
+               "name": "Main",
+               "request": "launch",
+               "mainClass": "app.Main",
+               "projectName": "BigProject_java_ee0c40ef"
+          },
+          {
+               "type": "java",
                "name": "LoginView",
                "request": "launch",
                "mainClass": "views.LoginView",

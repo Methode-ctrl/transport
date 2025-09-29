@@ -4,8 +4,8 @@ import connexion.DbConnection;
 import model.Trajet;
 
 import java.sql.*;
-import java.time.LocalDate;
-import java.time.LocalTime;
+// import java.time.LocalDate;
+// import java.time.LocalTime;
 import java.util.ArrayList;
 import java.util.List;
 
@@ -18,14 +18,14 @@ public class TrajetDAO {
 
             pstmt.setString(1, t.getVilleDepart());
             pstmt.setString(2, t.getVilleArrivee());
-            pstmt.setDate(3, Date.valueOf(t.getDateDepart()));
-            pstmt.setTime(4, Time.valueOf(t.getHeureDepart()));
+            pstmt.setDate(3, t.getDateDepart() != null ? Date.valueOf(t.getDateDepart()) : null);
+            pstmt.setTime(4, t.getHeureDepart() != null ? Time.valueOf(t.getHeureDepart()) : null);
             pstmt.setLong(5, t.getId_agence());
 
             return pstmt.executeUpdate() > 0;
 
         } catch (SQLException e) {
-            e.printStackTrace();
+            e.printStackTrace(); // Remplacez par un logger si possible
         }
         return false;
     }
@@ -37,15 +37,15 @@ public class TrajetDAO {
 
             pstmt.setString(1, t.getVilleDepart());
             pstmt.setString(2, t.getVilleArrivee());
-            pstmt.setDate(3, Date.valueOf(t.getDateDepart()));
-            pstmt.setTime(4, Time.valueOf(t.getHeureDepart()));
+            pstmt.setDate(3, t.getDateDepart() != null ? Date.valueOf(t.getDateDepart()) : null);
+            pstmt.setTime(4, t.getHeureDepart() != null ? Time.valueOf(t.getHeureDepart()) : null);
             pstmt.setLong(5, t.getId_agence());
             pstmt.setInt(6, t.getIdTrajet());
 
             return pstmt.executeUpdate() > 0;
 
         } catch (SQLException e) {
-            e.printStackTrace();
+            e.printStackTrace(); // Remplacez par un logger si possible
         }
         return false;
     }
@@ -59,32 +59,34 @@ public class TrajetDAO {
             return pstmt.executeUpdate() > 0;
 
         } catch (SQLException e) {
-            e.printStackTrace();
+            e.printStackTrace(); // Remplacez par un logger si possible
         }
         return false;
     }
 
-   public Trajet getById(int id) {
-    Trajet trajet = null;
-    String sql = "SELECT * FROM trajets WHERE id_trajet = ?";
-    try (Connection conn = DbConnection.getConnection();
-         PreparedStatement stmt = conn.prepareStatement(sql)) {
-        stmt.setInt(1, id);
-        ResultSet rs = stmt.executeQuery();
-        if (rs.next()) {
-            trajet = new Trajet(id, sql, sql, null, null);
-            trajet.setIdTrajet(rs.getInt("id_trajet"));
-            trajet.setVilleDepart(rs.getString("ville_depart"));
-            trajet.setVilleArrivee(rs.getString("ville_arrivee"));
-            trajet.setDateDepart(rs.getDate("date_depart").toLocalDate());
-            trajet.setHeureDepart(rs.getTime("heure_depart").toLocalTime());
+    public Trajet getById(int id) {
+        Trajet trajet = null;
+        String sql = "SELECT * FROM trajets WHERE id_trajet = ?";
+        try (Connection conn = DbConnection.getConnection();
+             PreparedStatement stmt = conn.prepareStatement(sql)) {
+            stmt.setInt(1, id);
+            try (ResultSet rs = stmt.executeQuery()) {
+                if (rs.next()) {
+                    trajet = new Trajet(
+                        rs.getInt("id_trajet"),
+                        rs.getString("ville_depart"),
+                        rs.getString("ville_arrivee"),
+                        rs.getDate("date_depart") != null ? rs.getDate("date_depart").toLocalDate() : null,
+                        rs.getTime("heure_depart") != null ? rs.getTime("heure_depart").toLocalTime() : null,
+                        rs.getLong("id_agence")
+                    );
+                }
+            }
+        } catch (SQLException e) {
+            e.printStackTrace(); // Remplacez par un logger si possible
         }
-    } catch (SQLException e) {
-        e.printStackTrace();
+        return trajet;
     }
-    return trajet;
-}
-
 
     public List<Trajet> getAll() {
         List<Trajet> list = new ArrayList<>();
@@ -94,27 +96,18 @@ public class TrajetDAO {
              ResultSet rs = stmt.executeQuery(sql)) {
 
             while (rs.next()) {
-                Trajet t = new Trajet(0, sql, sql, null, null, 0);
-                t.setIdTrajet(rs.getInt("id_trajet"));
-                t.setVilleDepart(rs.getString("ville_depart"));
-                t.setVilleArrivee(rs.getString("ville_arrivee"));
-
-                Date sqlDate = rs.getDate("date_depart");
-                if (sqlDate != null) {
-                    t.setDateDepart(sqlDate.toLocalDate());
-                }
-
-                Time sqlTime = rs.getTime("heure_depart");
-                if (sqlTime != null) {
-                    t.setHeureDepart(sqlTime.toLocalTime());
-                }
-
-                t.setId_agence(rs.getInt("id_agence"));
+                Trajet t = new Trajet(
+                    rs.getInt("id_trajet"),
+                    rs.getString("ville_depart"),
+                    rs.getString("ville_arrivee"),
+                    rs.getDate("date_depart") != null ? rs.getDate("date_depart").toLocalDate() : null,
+                    rs.getTime("heure_depart") != null ? rs.getTime("heure_depart").toLocalTime() : null,
+                    rs.getLong("id_agence")
+                );
                 list.add(t);
             }
-
         } catch (SQLException e) {
-            e.printStackTrace();
+            e.printStackTrace(); // Remplacez par un logger si possible
         }
         return list;
     }
@@ -132,9 +125,8 @@ public class TrajetDAO {
             }
 
         } catch (SQLException e) {
-            e.printStackTrace();
+            e.printStackTrace(); // Remplacez par un logger si possible
         }
         return false;
     }
-
 }

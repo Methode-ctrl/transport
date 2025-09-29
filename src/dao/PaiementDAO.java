@@ -18,11 +18,12 @@ public class PaiementDAO {
     }
 
     // Récupère tous les paiements de la base de données
-    public static List<Paiement> getAll() {
+    public List<Paiement> getAllPaiements() {
         List<Paiement> list = new ArrayList<>();
         String sql = "SELECT * FROM paiements";
 
-        try (Statement stmt = conn.createStatement(); ResultSet rs = stmt.executeQuery(sql)) {
+        try (Statement stmt = conn.createStatement();
+             ResultSet rs = stmt.executeQuery(sql)) {
             while (rs.next()) {
                 Paiement paiement = new Paiement(
                     rs.getInt("id_paiement"),
@@ -43,11 +44,17 @@ public class PaiementDAO {
     public void addPaiement(Paiement p) {
         String sql = "INSERT INTO paiements (montant, date_paiement, id_reservation) VALUES (?, ?, ?)";
 
-        try (PreparedStatement ps = conn.prepareStatement(sql)) {
+        try (PreparedStatement ps = conn.prepareStatement(sql, Statement.RETURN_GENERATED_KEYS)) {
             ps.setDouble(1, p.getMontant());
             ps.setDate(2, new java.sql.Date(p.getDate_paiement().getTime()));
-            ps.setInt(4, p.getId_reservation());
+            ps.setInt(3, p.getId_reservation()); // Correction de l'index
             ps.executeUpdate();
+
+            try (ResultSet generatedKeys = ps.getGeneratedKeys()) {
+                if (generatedKeys.next()) {
+                    p.setId_paiement(generatedKeys.getInt(1)); // Récupérer l'ID généré
+                }
+            }
         } catch (SQLException e) {
             e.printStackTrace();
         }
@@ -60,8 +67,8 @@ public class PaiementDAO {
         try (PreparedStatement ps = conn.prepareStatement(sql)) {
             ps.setDouble(1, p.getMontant());
             ps.setDate(2, new java.sql.Date(p.getDate_paiement().getTime()));
-            ps.setInt(4, p.getId_reservation());
-            ps.setInt(5, p.getId_paiement());
+            ps.setInt(3, p.getId_reservation());
+            ps.setInt(4, p.getId_paiement()); // Correction de l'index
             ps.executeUpdate();
         } catch (SQLException e) {
             e.printStackTrace();
@@ -78,10 +85,5 @@ public class PaiementDAO {
         } catch (SQLException e) {
             e.printStackTrace();
         }
-    }
-
-    public List<Paiement> getAllPaiements() {
-     // TODO Auto-generated method stub
-     throw new UnsupportedOperationException("Unimplemented method 'getAllPaiements'");
     }
 }

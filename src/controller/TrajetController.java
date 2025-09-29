@@ -7,7 +7,7 @@ import views.Admin.TrajetFormDialog;
 
 import javax.swing.*;
 import java.awt.*;
-import java.sql.SQLException;
+
 import java.util.List;
 
 public class TrajetController {

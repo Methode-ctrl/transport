@@ -10,7 +10,7 @@ public class Paiement {
 
     public Paiement() {}
 
-    public Paiement(int id, double montant, Date date_paiement, int id_reservation) {
+    public Paiement(int Id_paiement, double montant, Date date_paiement, int id_reservation) {
         this.Id_paiement = Id_paiement;
         this.montant = montant;
         this.date_paiement = date_paiement;

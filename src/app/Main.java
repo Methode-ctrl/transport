@@ -8,7 +8,7 @@ import controller.LoginController;
 
 public class Main {
     public static void main(String[] args) {
-        try {
+        try { 
             UIManager.setLookAndFeel(new FlatLightLaf());
         } catch (UnsupportedLookAndFeelException e) {
             System.err.println("💡 FlatLaf non trouvé. Apparence par défaut utilisée.");

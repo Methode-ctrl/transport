@@ -10,7 +10,7 @@ public class Voyageur {
     public Voyageur() {
     }
 
-    public Voyageur(long l, String string, String string2, String string3, String string4) {
+    public Voyageur(long idVoyageur, String nom, String prenom, String email, String telephone) {
         this.idVoyageur = idVoyageur;
         this.nom = nom;
         this.prenom = prenom;

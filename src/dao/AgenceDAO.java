@@ -81,7 +81,7 @@ public class AgenceDAO {
     }
 
     public List<Agence> getAllAgences() {
-     // TODO Auto-generated method stub
+  
      throw new UnsupportedOperationException("Unimplemented method 'getAllAgences'");
     }
 }

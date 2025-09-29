@@ -5,5 +5,6 @@
     "java.project.outputPath": "lib",
     "java.project.referencedLibraries": [
         "c:\\Users\\james\\Desktop\\HTML\\Bank\\lib\\mysql-connector-java-8.0.12.jar"
-    ]
+    ],
+    "java.jdt.ls.vmargs": "-XX:+UseParallelGC -XX:GCTimeRatio=4 -XX:AdaptiveSizePolicyWeight=90 -Dsun.zip.disableMemoryMapping=true -Xmx4G -Xms100m -Xlog:disable"
 }

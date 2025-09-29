@@ -3,7 +3,6 @@ package dao;
 import connexion.DbConnection;
 import model.Branche;
 
-import java.awt.LayoutManager;
 import java.sql.*;
 import java.util.ArrayList;
 import java.util.List;
@@ -68,8 +67,24 @@ public class BrancheDAO {
         }
     }
 
-    public LayoutManager getAll() {
-     // TODO Auto-generated method stub
-     throw new UnsupportedOperationException("Unimplemented method 'getAll'");
+    public List<Branche> getAll() {
+
+        List<Branche> branches = new ArrayList<>();
+        String sql = "SELECT * FROM branches";
+        try (Connection conn = DbConnection.getConnection();
+             Statement stmt = conn.createStatement();
+             ResultSet rs = stmt.executeQuery(sql)) {
+            while (rs.next()) {
+                branches.add(new Branche(
+                    rs.getLong("id_branche"),
+                    rs.getString("nom"),
+                    rs.getString("adresse"),
+                    rs.getLong("id_agence")
+                ));
+            }
+        } catch (SQLException e) {
+            e.printStackTrace();
+        }
+        return branches;
     }
 }

@@ -1,97 +1,3 @@
-// package views.Employe;
-
-// import javax.swing.*;
-// import javax.swing.table.DefaultTableModel;
-// import java.awt.*;
-
-// public class AccueilEmployeView extends JPanel {
-
-//     private final JTable table;
-//     private final DefaultTableModel model;
-//     private final JPanel center;
-
-//     public AccueilEmployeView() {
-//         this.setLayout(new BorderLayout());
-//         this.setBackground(Color.WHITE);
-
-//         this.table = new JTable();
-//         this.model = new DefaultTableModel();
-//         this.center = new JPanel(new BorderLayout());
-
-//         this.add(center, BorderLayout.CENTER);
-//         showHome();
-//     }
-
-//     private void showHome() {
-//         center.removeAll();
-
-//         JPanel accueilPanel = new JPanel();
-//         accueilPanel.setLayout(new BoxLayout(accueilPanel, BoxLayout.Y_AXIS));
-//         accueilPanel.setBackground(Color.WHITE);
-//         accueilPanel.setBorder(BorderFactory.createEmptyBorder(30, 30, 30, 30));
-
-//         // Image
-//         JLabel imageLabel = new JLabel();
-//         ImageIcon imageIcon = new ImageIcon(getClass().getResource("/Image/Bus.png"));
-//         Image img = imageIcon.getImage().getScaledInstance(600, 300, Image.SCALE_SMOOTH);
-//         imageLabel.setIcon(new ImageIcon(img));
-//         imageLabel.setAlignmentX(Component.CENTER_ALIGNMENT);
-
-//         // Titre principal
-//         JLabel titre = new JLabel("Bienvenue chez Transport Express");
-//         titre.setFont(new Font("Segoe UI", Font.BOLD, 30));
-//         titre.setForeground(new Color(30, 144, 255));
-//         titre.setAlignmentX(Component.CENTER_ALIGNMENT);
-//         titre.setBorder(BorderFactory.createEmptyBorder(20, 0, 10, 0));
-
-//         // Sous-titre
-//         JLabel sousTitre = new JLabel("Gérez vos réservations, trajets, horaires et bien plus !");
-//         sousTitre.setFont(new Font("Segoe UI", Font.PLAIN, 20));
-//         sousTitre.setAlignmentX(Component.CENTER_ALIGNMENT);
-//         sousTitre.setBorder(BorderFactory.createEmptyBorder(0, 0, 20, 0));
-
-//         // Description
-//         JTextArea description = new JTextArea(
-//             "Votre solution rapide et fiable pour la gestion des trajets, des réservations et des paiements dans le secteur du transport.\n\n"
-//           + "Que vous soyez employé ou voyageur, notre plateforme vous permet d’organiser, consulter et suivre toutes les opérations liées à vos déplacements en toute simplicité.");
-//         description.setFont(new Font("Segoe UI", Font.PLAIN, 18));
-//         description.setEditable(false);
-//         description.setLineWrap(true);
-//         description.setWrapStyleWord(true);
-//         description.setOpaque(false);
-//         description.setAlignmentX(Component.CENTER_ALIGNMENT);
-//         description.setMaximumSize(new Dimension(800, 160));
-
-//         // Infos
-//         JLabel info1 = new JLabel(" Horaires disponibles (7jr/7)");
-//         JLabel info2 = new JLabel(" Flotte de bus moderne");
-//         JLabel info3 = new JLabel(" Service client réactif");
-
-//         for (JLabel label : new JLabel[] { info1, info2, info3 }) {
-//             label.setFont(new Font("Segoe UI", Font.PLAIN, 20));
-//             label.setForeground(new Color(30, 144, 255));
-//             label.setAlignmentX(Component.CENTER_ALIGNMENT);
-//             label.setBorder(BorderFactory.createEmptyBorder(5, 0, 0, 0));
-//         }
-
-//         // Ajout des composants
-//         accueilPanel.add(imageLabel);
-//         accueilPanel.add(titre);
-//         accueilPanel.add(sousTitre);
-//         accueilPanel.add(description);
-//         accueilPanel.add(Box.createRigidArea(new Dimension(0, 20)));
-//         accueilPanel.add(info1);
-//         accueilPanel.add(info2);
-//         accueilPanel.add(info3);
-
-//         center.add(accueilPanel, BorderLayout.CENTER);
-//         center.revalidate();
-//         center.repaint();
-//     }
-// }
-
-
-
 package views.Employe;
 
 import javax.swing.*;
@@ -255,7 +161,7 @@ public class AccueilEmployeView extends JPanel {
             new EmptyBorder(30, 25, 30, 25)
         ));
 
-        JLabel descTitle = new JLabel("À propos de notre plateforme");
+        JLabel descTitle = new JLabel("À propos de notre application");
         descTitle.setFont(new Font("Segoe UI", Font.BOLD, 22));
         descTitle.setForeground(TEXT_PRIMARY);
         descTitle.setAlignmentX(Component.LEFT_ALIGNMENT);
